@@ -1,0 +1,21 @@
+season,league_id,league,teams,matches,home_wins,draws,away_wins,home_win_pct,draw_pct,away_win_pct,home_minus_away_win_pp,source_url
+2020-21,en.1,Premier League,20,380,144,83,153,37.8947,21.8421,40.2632,-2.3684,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/en.1.json
+2020-21,de.1,Bundesliga,18,306,129,81,96,42.1569,26.4706,31.3725,10.7843,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/de.1.json
+2020-21,es.1,La Liga,20,380,158,109,113,41.5789,28.6842,29.7368,11.8421,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/es.1.json
+2020-21,fr.1,Ligue 1,20,380,142,95,143,37.3684,25.0000,37.6316,-0.2632,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/fr.1.json
+2020-21,it.1,Serie A,20,380,156,96,128,41.0526,25.2632,33.6842,7.3684,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/it.1.json
+2021-22,en.1,Premier League,20,380,163,88,129,42.8947,23.1579,33.9474,8.9474,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/en.1.json
+2021-22,de.1,Bundesliga,18,306,143,73,90,46.7320,23.8562,29.4118,17.3203,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/de.1.json
+2021-22,es.1,La Liga,20,380,165,111,104,43.4211,29.2105,27.3684,16.0526,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/es.1.json
+2021-22,fr.1,Ligue 1,20,380,162,102,116,42.6316,26.8421,30.5263,12.1053,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/fr.1.json
+2021-22,it.1,Serie A,20,380,148,98,134,38.9474,25.7895,35.2632,3.6842,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/it.1.json
+2022-23,en.1,Premier League,20,380,184,87,109,48.4211,22.8947,28.6842,19.7368,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/en.1.json
+2022-23,de.1,Bundesliga,18,306,145,75,86,47.3856,24.5098,28.1046,19.2810,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/de.1.json
+2022-23,es.1,La Liga,20,380,182,89,109,47.8947,23.4211,28.6842,19.2105,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/es.1.json
+2022-23,fr.1,Ligue 1,20,380,163,92,125,42.8947,24.2105,32.8947,10.0000,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/fr.1.json
+2022-23,it.1,Serie A,20,380,161,100,119,42.3684,26.3158,31.3158,11.0526,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/it.1.json
+2023-24,en.1,Premier League,20,380,175,82,123,46.0526,21.5789,32.3684,13.6842,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/en.1.json
+2023-24,de.1,Bundesliga,18,306,134,81,91,43.7908,26.4706,29.7386,14.0523,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/de.1.json
+2023-24,es.1,La Liga,20,380,167,107,106,43.9474,28.1579,27.8947,16.0526,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/es.1.json
+2023-24,fr.1,Ligue 1,18,306,120,81,105,39.2157,26.4706,34.3137,4.9020,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/fr.1.json
+2023-24,it.1,Serie A,20,380,159,112,109,41.8421,29.4737,28.6842,13.1579,https://github.com/openfootball/football.json/blob/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/it.1.json

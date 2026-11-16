@@ -13,14 +13,6 @@ Data source: [OpenFootball football.json, CC0 1.0](https://github.com/openfootba
 
 For a worked explanation of how home wins, draws and away wins map to the three outcomes, see [BetBase’s guide to 1X2 results](https://betbase.site/en/guides/sports-betting/1x2-moneyline-betting).
 
-## Reproduce the CSVs
+## Reproducibility
 
-Use Python 3 and Git. From this repository, clone the upstream OpenFootball project at the pinned revision and run the builder:
-
-```sh
-git clone https://github.com/openfootball/football.json.git
-git -C football.json checkout e6744429ee395bc86f247348c6184bb08d4eb361
-python build-kaggle-football.py football.json reproduced
-```
-
-Run the notebook with Python, pandas and Matplotlib to recreate the chart from the included match results. The [BetBase methodology](https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology) provides the formula, worked examples and limitations. See also the [interactive chart](https://www.datawrapper.de/_/UDSbD/) and [Kaggle dataset](https://www.kaggle.com/datasets/betbasesite/european-football-draws-and-home-advantage-202024).
+See the [BetBase methodology](https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology) for the formula, limitations and worked examples. The [companion repository](https://github.com/gimlak/european-football-home-advantage) includes the data preparation script and a notebook.

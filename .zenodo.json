@@ -1,0 +1,30 @@
+{
+  "title": "European Football Draws and Home Advantage, 2020–24",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "BetBase"
+    }
+  ],
+  "description": "<p>This dataset contains 7,230 regular-season match results from the Premier League, Bundesliga, La Liga, Ligue 1, and Serie A, covering four complete seasons from 2020/21 through 2023/24.</p>\n<p><code>matches.csv</code> contains full-time scores and outcomes. <code>league_season_summary.csv</code> contains sample sizes and home-win, draw, and away-win rates for 20 league-seasons. The home-win gap is the difference between home-win and away-win rates in percentage points. Draws are included in the denominator.</p>\n<p>See the <a href=\"https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology\">BetBase methodology</a> for the formula and worked examples and the <a href=\"https://github.com/gimlak/european-football-home-advantage\">companion GitHub repository</a> for the data preparation script and notebook. Match results are derived from <a href=\"https://github.com/openfootball/football.json/tree/e6744429ee395bc86f247348c6184bb08d4eb361\">a pinned OpenFootball revision</a>.</p>",
+  "access_right": "open",
+  "license": "cc-zero",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "association football",
+    "home advantage",
+    "match results",
+    "European football"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology"
+    },
+    {
+      "relation": "isDerivedFrom",
+      "identifier": "https://github.com/openfootball/football.json/tree/e6744429ee395bc86f247348c6184bb08d4eb361"
+    }
+  ]
+}

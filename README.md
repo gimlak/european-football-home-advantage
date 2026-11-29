@@ -24,3 +24,9 @@ python build-kaggle-football.py football.json reproduced
 ```
 
 Run the notebook with Python, pandas and Matplotlib to recreate the chart from the included match results. The [BetBase methodology](https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology) provides the formula, worked examples and limitations. See also the [interactive chart](https://www.datawrapper.de/_/UDSbD/) and [Kaggle dataset](https://www.kaggle.com/datasets/betbasesite/european-football-draws-and-home-advantage-202024).
+
+## Explore examples from this dataset
+
+- [Football Return Fixtures](https://football-return-fixtures.ambercarnation1.chatgpt.site/) compares how the same clubs fared when they swapped venues.
+- [Football Outcome Explorer](https://gimlak-football-outcome-explorer.static.hf.space/) lets you filter home, draw and away rates by league and season.
+- [Zenodo archive](https://zenodo.org/records/24287364) is the citable release, and the [Hugging Face dataset viewer](https://huggingface.co/datasets/gimlak/european-football-draws-home-advantage-2020-24) lets you inspect the rows and aggregates without cloning the repository.

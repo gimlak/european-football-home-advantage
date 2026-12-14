@@ -25,6 +25,14 @@ python build-kaggle-football.py football.json reproduced
 
 Run the notebook with Python, pandas and Matplotlib to recreate the chart from the included match results. The [BetBase methodology](https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology) provides the formula, worked examples and limitations. See also the [interactive chart](https://www.datawrapper.de/_/UDSbD/) and [Kaggle dataset](https://www.kaggle.com/datasets/betbasesite/european-football-draws-and-home-advantage-202024).
 
+## Test a Poisson model on this data
+
+[`poisson-model-football.ipynb`](poisson-model-football.ipynb) builds the basic Poisson goals model and forecasts 5,171 of these matches, using only earlier results from the same season. Home teams it rated at 70% or more averaged 79.3% in the model and won 67.8% of their matches. The gap had the same sign in all five leagues and all four seasons.
+
+![Model forecasts and real home win rates in seven groups of matches](poisson-calibration.png)
+
+The notebook needs pandas, NumPy and Matplotlib. The data has no odds, so it does not test betting profit. For a worked example with two teams, see [how the Poisson model works](https://betbase.site/en/guides/football/poisson-model-football). The notebook code is MIT licensed.
+
 ## Explore examples from this dataset
 
 - [Football Return Fixtures](https://football-return-fixtures.ambercarnation1.chatgpt.site/) compares how the same clubs fared when they swapped venues.

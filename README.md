@@ -11,7 +11,7 @@ For example, Premier League teams won 144 of 380 fixtures at home and 153 away i
 
 Data source: [OpenFootball football.json, CC0 1.0](https://github.com/openfootball/football.json/tree/e6744429ee395bc86f247348c6184bb08d4eb361). This compilation is published under CC0 1.0.
 
-For a worked explanation of how home wins, draws and away wins map to the three outcomes, see [BetBase’s guide to 1X2 results](https://betbase.site/en/guides/sports-betting/1x2-moneyline-betting).
+For a worked explanation of how home wins, draws and away wins map to the three outcomes, see [BetBase’s guide to 1X2 results](https://betbase.site/en/guides/betting-markets/1x2-moneyline-betting).
 
 ## Reproduce the CSVs
 
@@ -23,7 +23,7 @@ git -C football.json checkout e6744429ee395bc86f247348c6184bb08d4eb361
 python build-kaggle-football.py football.json reproduced
 ```
 
-Run the notebook with Python, pandas and Matplotlib to recreate the chart from the included match results. The [BetBase methodology](https://betbase.site/en/guides/sports-betting/european-football-home-advantage-methodology) provides the formula, worked examples and limitations. See also the [interactive chart](https://www.datawrapper.de/_/UDSbD/) and [Kaggle dataset](https://www.kaggle.com/datasets/betbasesite/european-football-draws-and-home-advantage-202024).
+Run the notebook with Python, pandas and Matplotlib to recreate the chart from the included match results. The [BetBase methodology](https://betbase.site/en/guides/football/european-football-home-advantage-methodology) provides the formula, worked examples and limitations. See also the [interactive chart](https://www.datawrapper.de/_/UDSbD/) and [Kaggle dataset](https://www.kaggle.com/datasets/betbasesite/european-football-draws-and-home-advantage-202024).
 
 ## Test a Poisson model on this data
 
@@ -36,5 +36,5 @@ The notebook needs pandas, NumPy and Matplotlib. The data has no odds, so it doe
 ## Explore examples from this dataset
 
 - [Football Return Fixtures](https://football-return-fixtures.ambercarnation1.chatgpt.site/) compares how the same clubs fared when they swapped venues.
-- [Football Outcome Explorer](https://gimlak-football-outcome-explorer.static.hf.space/) lets you filter home, draw and away rates by league and season.
+- [Football Outcome Explorer](https://betbase.site/en/tools/football-outcome-explorer) lets you filter home, draw and away rates by league and season. A [copy on Hugging Face](https://gimlak-football-outcome-explorer.static.hf.space/) runs the same app.
 - [Zenodo archive](https://zenodo.org/records/24287364) is the citable release, and the [Hugging Face dataset viewer](https://huggingface.co/datasets/gimlak/european-football-draws-home-advantage-2020-24) lets you inspect the rows and aggregates without cloning the repository.
